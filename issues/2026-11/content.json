@@ -4,14 +4,12 @@
   "slug": "2026-11",
   "hero_headline": "Everybody is experimenting. Almost nobody can measure it.",
   "intro": "Two things landed this month. Districts are admitting out loud that they cannot tell whether their AI pilots are working, and Tennessee published what it actually expects from us. There is also a training video from me at the top, the first of one a month.",
-
   "editor_pick": {
     "title": "Tennessee published its own guiding principles for AI in schools",
     "blurb": "Seven principles from SCORE, written for Tennessee leaders, not borrowed from a national think tank. Worth reading because it names the state policy we are already living under, including Public Chapter 808, which required every district serving K-5 to adopt a policy on instructional device use. We adopted ours in June as Policy 4.215.",
     "source": "Tennessee SCORE",
     "url": "https://tnscore.org/assets/documents/AI-Guiding-Principles-Memo-FINAL100726.pdf"
   },
-
   "video": {
     "url": "https://www.loom.com/share/c1353fe4acee4b9fabcd38300f70cc8d",
     "label": "Training Video",
@@ -24,7 +22,6 @@
     },
     "placement": "after_pick"
   },
-
   "sections": [
     {
       "name": "Leading & Policy",
@@ -197,11 +194,10 @@
       ]
     }
   ],
-
   "deck": {
     "label": "Analog Inspiration",
     "title": "Two cards for this month",
-    "note": "DRAFT, Jason to rewrite: two moves from the Analog Inspiration deck, one for teachers and one to hand to students.",
+    "note": "Two moves from the Analog Inspiration deck this month, one for you and one to hand to your students.",
     "cards": [
       {
         "name": "Authenticity",
@@ -210,7 +206,7 @@
         "image_alt": "Authenticity card: share your learning outcomes with AI and ask it for three authentic assessment ideas that emphasize real world application and mirror the tasks, scenarios and deliverables students will meet in their working lives.",
         "headline": "Ask for assessments that look like real work",
         "body": "Give AI your learning outcomes and ask for three different authentic assessment ideas built on them. Tell it the assessments should emphasize real world application and mirror the tasks, scenarios, workflows and deliverables students will actually run into later, at work and in life.",
-        "try": "DRAFT, Jason to rewrite: take one unit you already teach, paste in the standards, and see if any of the three is better than the test you have been giving."
+        "try": "Try it on one unit you already teach. Paste in the standards, read the three ideas, and keep the one that beats the test you gave last year."
       },
       {
         "name": "Bias",
@@ -219,11 +215,10 @@
         "image_alt": "Bias card: students act as AI auditors, experimenting with tools to expose errors, find inconsistencies and uncover assumptions in their subject area, then sharing their audits with peers.",
         "headline": "Put students to work as AI auditors",
         "body": "Have students dig into how AI tools get things wrong, then test the tools themselves to surface errors, inconsistencies and buried assumptions in their own subject. What words does it use in this field? Whose perspective is missing from the answer? What does an image generator assume when you ask it for a picture? Then have them share what they found with the class.",
-        "try": "DRAFT, Jason to rewrite: works in any subject, and students are usually faster at breaking these tools than we are."
+        "try": "Works in any subject, and your students will break these tools faster than you will. Let them, then ask what they found."
       }
     ]
   },
-
   "challenge": {
     "title": "Name the most repetitive twenty minutes of your week",
     "body": "Everybody has one. The same email you retype, the same form, the same list you rebuild from scratch. Tell me what yours is and whether you have tried handing the first pass to AI. Bus drivers, bookkeepers, cafeteria managers and third grade teachers all welcome, and the answers shape what we train on next.",
