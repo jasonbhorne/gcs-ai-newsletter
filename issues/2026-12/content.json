@@ -1,0 +1,272 @@
+{
+  "month_year": "December 2026",
+  "issue_no": 25,
+  "slug": "2026-12",
+  "hero_headline": "Google drew a line. Tennessee wrote the standards.",
+  "intro": "Los Angeles turned off Google's AI summaries on student devices, our State Board approved computer science standards that teach kids to double check what AI tells them, and the training video this month is the one tool I would hand every teacher: an AI that only answers from the documents you give it.",
+  "editor_pick": {
+    "title": "Can AI Take on the Grunt Work So Educators Can Focus on Student Learning?",
+    "blurb": "A district of about 3,800 students near Buffalo spent about six hours laying out a single after-school bus run, with sign-ups due two weeks ahead. The superintendent built a routing tool with AI, says the job is now minutes, and students can sign up the same morning while the driver gets printed turn-by-turn directions. No results yet, since it was still rolling out when this was written, but it is the clearest picture this month of AI doing office work instead of student work.",
+    "source": "Education Week",
+    "url": "https://www.edweek.org/technology/can-ai-take-on-the-grunt-work-so-educators-can-focus-on-student-learning/2026/11"
+  },
+  "video": {
+    "url": "https://www.loom.com/share/9915f40ce4204d39925b38d3d091a7dd",
+    "label": "Training Video",
+    "title": "NotebookLM for Teachers, Students, and Parents",
+    "blurb": "Sixteen minutes. NotebookLM is Google's AI that answers only from the documents you hand it, which makes it the right tool for a specific pile of paper. I start with our board policies and ask what they say about AI use, including how Policy 4.214 connects to our internet safety and plagiarism rules. Then I build a sixth grade science notebook from the Tennessee standards and turn it into an infographic, an interactive report, an audio overview and a mind map. I finish with a student-facing notebook that produces flashcards, a quiz and a slide deck, shared by link with a GCS sign-in.",
+    "caption": "Google renamed NotebookLM to Gemini Notebook in July 2026, so the menus may not match the video word for word.",
+    "placement": "after_pick"
+  },
+  "sections": [
+    {
+      "name": "Leading & Policy",
+      "sub": "For the people making the calls",
+      "kind": "read",
+      "items": [
+        {
+          "source": "The Associated Press via WTOP",
+          "title": "Los Angeles schools block Google's AI features, consider dropping tech giant's products",
+          "takeaway": "LA quietly turned off AI Overviews in Google Search on school devices, the largest district yet to do it, after Google said schools that block its AI will lose Search too. Half a million students, no formal announcement, and a CIO who says the default search engine can change overnight. If your students search on a school Chromebook, this is your story.",
+          "url": "https://wtop.com/national/2026/11/as-google-threatens-to-cut-schools-search-access-los-angeles-blocks-ai-features"
+        },
+        {
+          "source": "EdSurge",
+          "title": "Google Says Schools Can't Have Search Without AI. Some Are Finding a Way.",
+          "takeaway": "Niles Community Schools in Michigan posted a free Chrome extension that strips the AI summaries, and Google now says its AI tools and Search go off by default for K-12 student accounts in early 2027 until an admin turns them on. The workaround piece to read alongside the LA story.",
+          "url": "https://www.edsurge.com/news/google-says-schools-cant-have-search-without-ai-some-are-finding-a-way"
+        },
+        {
+          "source": "Tennessee Firefly",
+          "title": "State Board Wraps 2026 with Final Votes on School Choice, Licensing, and AI Standards",
+          "takeaway": "Firefly reports the State Board approved revised computer science standards under which students learn what AI is, how it uses data, and why its answers need a human check, with unplugged lessons allowed in elementary. Its earlier preview puts the start at 2027-28. One board member called the multi-year review cycle an eternity in AI.",
+          "url": "https://tnfirefly.com/news/state-board-wraps-2026-with-final-votes-on-school-choice-licensing-and-ai-standards"
+        },
+        {
+          "source": "Chalkbeat Tennessee",
+          "title": "Knox County to replace trade school with data science academy, sparking backlash",
+          "takeaway": "Knox County plans to turn its Byington-Solway trade school into a data science academy next fall, 50 students to start and 200 within four years, and no board vote is required. Families of the trades programs plan to push back at the December board meeting. Worth a read before the same question reaches our own CTE conversations.",
+          "url": "https://www.chalkbeat.org/tennessee/2026/11/25/knox-county-replaces-trades-with-data-science/"
+        },
+        {
+          "source": "The 74 (opinion)",
+          "title": "States Don't Have to Solve the AI Education Equation Alone. Tennessee Shows How",
+          "takeaway": "Two researchers hold up SCORE, a nonprofit with no formal authority over districts, as the national model: an 18 month working group whose recommendations landed in the state action plan, then a seven district pilot of one AI tutor. The pilot evidence is satisfaction surveys, and the authors say it is not a final verdict. Good to know what is being said about Tennessee.",
+          "url": "https://www.the74million.org/article/states-dont-have-to-solve-the-ai-education-equation-alone-tennessee-shows-how"
+        },
+        {
+          "source": "Education Week",
+          "title": "Anthropic Agrees to Protections for Teachers Who Use Claude",
+          "takeaway": "Anthropic signed on to contract terms negotiated by the teachers unions: student and educator data cannot be used to train its models, and humans must review any grading, discipline or placement decision AI informed. It covers only Claude for Teachers, which has no student-facing tools, and districts opt in for future licenses. Microsoft signed similar terms in September. The union is still negotiating with OpenAI.",
+          "url": "https://www.edweek.org/technology/anthropic-agrees-to-protections-for-teachers-who-use-claude/2026/11"
+        }
+      ]
+    },
+    {
+      "name": "In the Classroom",
+      "sub": "Teaching, learning, and the students themselves",
+      "kind": "read",
+      "items": [
+        {
+          "source": "THE Journal",
+          "title": "Stop Asking Whether Students Can Use AI",
+          "takeaway": "An Illinois high school district replaced yes or no rules with four levels posted in every classroom: Level 0 No AI, Level 1 AI Planning, Level 2 AI Collaboration, Level 3 Full AI Use. The author's line is the point: this is not about making AI easier to police, it is about making expectations easier to teach. Self-reported with no outcome data, and still the most usable framework in this issue.",
+          "url": "https://thejournal.com/articles/2026/10/27/stop-asking-whether-students-can-use-ai.aspx"
+        },
+        {
+          "source": "Tech & Learning",
+          "title": "3 Ways To Shift AI Mindset From Suspicion to Productivity",
+          "takeaway": "A Harvard Center for Digital Thriving report built on a survey of more than 1,000 teachers and principals finds the suspicion runs both ways: teachers assume students use AI to cheat, students assume teachers use it to grade their papers. The first fix is simple. Ask students what they actually use AI for instead of assuming.",
+          "url": "https://www.techlearning.com/technology/ai/3-ways-to-shift-ai-mindset-from-suspicion-to-productivity"
+        },
+        {
+          "source": "EdSurge",
+          "title": "The Day the Take-Home Essay Died: How I Stopped Grading AI and Started Designing Real Learning",
+          "takeaway": "A middle school library media specialist stopped trying to catch AI essays and redesigned the work instead. AI writes three intentionally biased summaries and students take them apart, then they defend their own projects in a live Shark Tank pitch with questions from peers. First person, no data, very practical.",
+          "url": "https://www.edsurge.com/news/the-day-the-take-home-essay-died-how-i-stopped-grading-ai-and-started-designing-real-learning"
+        },
+        {
+          "source": "Education Week",
+          "title": "Teachers Pinpoint What's Missing in Professional Development About AI",
+          "takeaway": "About two thirds of educators have had at least one AI training session, up from 56 percent last year, in a survey of 852. What teachers say is missing is hands-on practice, not another demonstration of what AI can do. One asked for a fake spreadsheet to practice on. That is the spirit of the video above.",
+          "url": "https://www.edweek.org/leadership/teachers-pinpoint-whats-missing-in-professional-development-about-ai/2026/11"
+        }
+      ]
+    },
+    {
+      "name": "Early Learning",
+      "sub": "For the Pre-K, kindergarten, and early primary crews",
+      "kind": "read",
+      "items": [
+        {
+          "source": "ZERO TO THREE",
+          "title": "AI and Early Childhood Development: Frequently Asked Questions",
+          "takeaway": "For infant, toddler and preschool teachers, one test for any tool: does it strengthen learning and human relationships. The guidance says AI should save adults time and support high quality interactions with children, not replace the role teachers and caregivers play. Published in June and still the clearest plain-English guide out there.",
+          "url": "https://www.zerotothree.org/resource/ai-and-early-childhood-development-frequently-asked-questions/"
+        },
+        {
+          "source": "NASBE",
+          "title": "Setting Ed Tech and AI Policy for Young Children",
+          "takeaway": "As of August, 37 states have AI guidance for schools, and it rarely addresses kindergarten and leaves Pre-K out. The report also cites a survey finding that only 37 percent of pre-K teachers have had training on matching technology use to young children's development. If you teach Pre-K or kindergarten, the policy world has not caught up to you yet.",
+          "url": "https://www.nasbe.org/setting-ed-tech-and-ai-policy-for-young-children/"
+        },
+        {
+          "source": "Common Sense Media",
+          "title": "Common Sense Media Warns Against AI Toy Companions After Research Reveals Safety Risks",
+          "takeaway": "Timed for gift season. Common Sense says no child 5 and under should be given an AI toy companion, after its testing found 27 percent of toy outputs inappropriate for kids. Families will ask Pre-K and primary teachers about these. From January, and still the clearest answer to hand a parent.",
+          "url": "https://about.commonsensemedia.org/press-room/press-releases/common-sense-media-warns-against-ai-toy-companions-after-research-reveals-safety-risks"
+        }
+      ]
+    },
+    {
+      "name": "Tools & Wins",
+      "sub": "Things you can actually use",
+      "kind": "read",
+      "items": [
+        {
+          "source": "Google Workspace Updates",
+          "title": "Educators can now add Guided Learning to assignments in Google Classroom",
+          "takeaway": "Teachers can attach Guided Learning, the Gemini mode that walks students through steps instead of handing over answers, to any Classroom assignment, with class materials as context and a summary of how students used it. It only works where admins have Gemini turned on for the student group, so ask before you plan a lesson around it.",
+          "url": "https://workspaceupdates.googleblog.com/2026/11/educators-can-now-add-guided-learning-to-assignments-in-Google-Classroom-to-help-students-get-extra-support.html"
+        },
+        {
+          "source": "Google Workspace Updates",
+          "title": "Teacher-led Gemini Notebook in Google Classroom now offers insight summaries for educators",
+          "takeaway": "The companion to this month's video. Notebooks you assign through Classroom now show you engagement summaries and each student's chat transcript, students see a notice that you can see it, and external sharing is off by default. Same admin caveat as above.",
+          "url": "https://workspaceupdates.googleblog.com/2026/10/teacher-led-gemini-notebook-in-google-Classroom-now-offers-insight-summaries-for-educators-and-updated-sharing-settings-for-admins-including-trusted-domains.html"
+        },
+        {
+          "source": "Snorkl",
+          "title": "Snorkl: instant feedback on student thinking",
+          "takeaway": "Students record a spoken explanation while drawing on a whiteboard, the AI gives them instant feedback, and you get a class view. There is a free teacher tier. The catch is that student voice recordings go to outside AI providers, with identifying information stripped and no model training per the vendor, and no retention period is stated. Explore it yourself, but hold off with students until it clears a vendor privacy review.",
+          "url": "https://snorkl.app/"
+        }
+      ]
+    },
+    {
+      "name": "Beyond the Classroom",
+      "sub": "For maintenance, nutrition, transportation, HR, finance, technology, and school health",
+      "kind": "read",
+      "items": [
+        {
+          "source": "K-12 Dive",
+          "title": "Cybersecurity incidents hit over 50% of schools and districts in past year",
+          "takeaway": "Just over half of districts had a cybersecurity incident last year and about a third had one that disrupted operations, in a report from the Center for Internet Security and CoSN drawing on 426 tech leaders. Phishing is a top incident for 87 percent. The job this helps is everyone with an inbox. Slow down on the email that wants something right now.",
+          "url": "https://www.k12dive.com/news/cybersecurity-incidents-hit-over-50-of-schools-and-districts-in-past-year/872783/"
+        },
+        {
+          "source": "GovTech",
+          "title": "Jerome, Idaho, Schools Disclose Ransomware Attack",
+          "takeaway": "A ransomware attack on Oct. 17 closed an Idaho district for two days and sent it back to paper when it reopened Oct. 21. The district did not pay. Part of what caught it was teachers reporting ransom messages on their screens. If something looks wrong on your screen, tell Technology. That is the whole lesson.",
+          "url": "https://www.govtech.com/education/k-12/jerome-idaho-schools-disclose-ransomware-attack"
+        },
+        {
+          "source": "Microsoft Copilot Blog",
+          "title": "What's new in Microsoft Copilot, October 2026",
+          "takeaway": "For the business office. Copilot in Excel adds accounting skills that help reconcile accounts and prepare journal entries, and a clean data skill that finds the data quality problems that are easy to miss, with you reviewing every change. Several of these roll out worldwide in November. Whether our license includes them is a question for Technology, not a promise from me.",
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what's-new-in-microsoft-copilot--october-2026/4568528"
+        },
+        {
+          "source": "Education Week",
+          "title": "Nearly 1 in 3 District and School Leaders Skip AI for Operations. Here's What the Rest Do",
+          "takeaway": "Nearly a third of 262 district and school leaders use no AI for operations at all. The rest use it most for communications, translation, strategic planning, employee evaluation and class scheduling, and one Washington district uses it for bus routing and substitute rate analysis. A benchmark for where a central office sits.",
+          "url": "https://www.edweek.org/technology/nearly-1-in-3-district-and-school-leaders-skip-ai-for-operations-heres-what-the-rest-do/2026/10"
+        },
+        {
+          "source": "EdTech Magazine",
+          "title": "How To Manage AI Feature Creep in K-12 Ed Tech",
+          "takeaway": "The tool you vetted three years ago may have grown AI since: an LMS adding AI grading, an HR system adding candidate screening, security cameras adding analytics. Schools rarely re-review mid-contract. The fix is an inventory, risk tiers, and one named person who can hit pause. For anyone who owns a software contract.",
+          "url": "https://edtechmagazine.com/k12/article/2026/11/how-manage-ai-feature-creep-k-12-ed-tech"
+        }
+      ]
+    },
+    {
+      "name": "Proceed With Caution",
+      "sub": "The other side of the conversation",
+      "caution": true,
+      "note": "A standing spot for the honest watch-outs. AI is a tool, not a shortcut around judgment, and these are the limits and risks worth keeping in front of us.",
+      "kind": "read",
+      "items": [
+        {
+          "source": "The Hechinger Report",
+          "title": "39 meta-analyses, 39 positive findings: An audit finds serious flaws in research on AI in education",
+          "takeaway": "Every one of 39 meta-analyses concluded AI helps learning. An audit of 14 of them found serious conceptual and statistical flaws in all 14, and one has since been retracted. The audit is a single-author preprint, so weigh it accordingly, but the closing advice is sound: experiment cautiously, starting with small groups of students.",
+          "url": "https://hechingerreport.org/proof-points-ai-education-meta-analysis"
+        },
+        {
+          "source": "WJLA",
+          "title": "Students sue Baltimore Co. schools and AI company after bag of chips mistaken for a gun",
+          "takeaway": "Four Baltimore County students were held at gunpoint by police in October 2025 after an AI weapons detector flagged a bag of chips. No firearm was found. They have now sued the district, the police and the vendor, which says school safety staff cancelled the alert within about two minutes. These are allegations, and the lesson stands: an alert still needs a human who can stop the chain.",
+          "url": "https://wjla.com/news/local/students-sue-baltimore-co-schools-and-ai-company-after-bag-of-chips-mistaken-for-a-gun"
+        },
+        {
+          "source": "Education Week",
+          "title": "Fake AI Images Are Targeting Students and Teachers. Schools Aren't Prepared",
+          "takeaway": "One in three educators does not know whether their district has a policy on AI-generated fake images, 22 percent say there is none, and most have had no training on them. The practical advice from the Center for Democracy and Technology is to amend the harassment and cyberbullying policy you already have rather than write a new one. Read it before you need it.",
+          "url": "https://www.edweek.org/leadership/fake-ai-images-are-targeting-students-and-teachers-schools-arent-prepared/2026/11"
+        },
+        {
+          "source": "The Hechinger Report",
+          "title": "Same researcher, opposite results",
+          "takeaway": "One researcher released two AI tutor studies in October. An AI math practice site used by 6,000 Arizona middle schoolers tracked with higher scores, though only 6 percent used it a half hour a week and the study cannot prove cause. A randomized trial of an AI assistant in college courses lowered grades, most for first-generation students, and only 15 percent ever used it. Design matters more than the label.",
+          "url": "https://hechingerreport.org/proof-points-ai-tutor-results/"
+        },
+        {
+          "source": "The 74 (opinion)",
+          "title": "Ditch School-Issued Laptops and Bring Back Computer Labs",
+          "takeaway": "A Fordham Institute researcher argues districts should sharply curtail 1:1 devices, citing his own survey in which 76 percent of high school students and recent graduates report at least one daily off-task tech behavior during class, phones included. Opinion, and he says plainly the research is not causal. Still the provocation of the month for anyone running a 1:1 program.",
+          "url": "https://www.the74million.org/article/ditch-school-issued-laptops-and-bring-back-computer-labs/"
+        }
+      ]
+    },
+    {
+      "name": "Press Play",
+      "sub": "For the commute",
+      "kind": "listen",
+      "items": [
+        {
+          "source": "The AI in Education Podcast, 41 min",
+          "title": "Are AI Tutors Making Students Learn Less?",
+          "takeaway": "Two hosts walk through two new randomized trials. In one, AI tutoring was as effective as expert human tutoring, but students covered less material and showed no gain on the final test. In the other, students offered AI tutors performed worse and rarely used them. An Australian show working from UK and university studies, and an honest conversation.",
+          "url": "http://aipodcast.education/are-ai-tutors-making-students-learn-less"
+        },
+        {
+          "source": "The AI in Education Podcast, 38 min",
+          "title": "Why Teachers Are Abandoning AI Tools That Save Them Time?",
+          "takeaway": "On England's Oak National Academy lesson assistant, which saves teachers time while adoption declines, and on whether AI is helping students become better thinkers or just making the work easier. A good listen for anyone wondering why a tool that works goes unused.",
+          "url": "http://aipodcast.education/why-teachers-are-abandoning-ai-tools-that-save-them-time"
+        }
+      ]
+    }
+  ],
+  "deck": {
+    "label": "Analog Inspiration",
+    "title": "Two cards for this month",
+    "note": "Two more moves from the Analog Inspiration deck, one for you and one to hand to your students. Both of them put the thinking back on the human.",
+    "cards": [
+      {
+        "name": "Reflection",
+        "audience": "Teacher move",
+        "image": "card-reflection_opt.jpg",
+        "image_alt": "Reflection card: collect anonymized student feedback and ask AI what themes emerge about your teaching or students' experiences, then pair those insights with your own reflection on what you are most proud of, what you might do differently next term, and what you can change tomorrow.",
+        "headline": "Hold up the mirror, with a little help",
+        "body": "Collect anonymous student feedback on your class and ask AI one question: what themes emerge from this feedback about my teaching or about students' experiences? Then set the AI aside and do the part only you can do. What are you most proud of? What would you do differently next semester? What can you change tomorrow? The card opens with Parker Palmer: knowing yourself is as crucial to good teaching as knowing your students and your subject.",
+        "try": "Strip names before you paste anything in, then try it on one exit ticket or end of unit survey. Keep the three questions. They are the point. The AI just sorts the pile."
+      },
+      {
+        "name": "Wonder",
+        "audience": "Student move",
+        "image": "card-wonder_opt.jpg",
+        "image_alt": "Wonder card: students ask AI to randomly pick a place on Earth, such as a museum, city, landmark, national park, glacier or ancient city, then find a meaningful or surprising connection between that place and a core concept from the course, sharing it as a post, a shared map, or a short weekly presentation.",
+        "headline": "Send the lesson somewhere random",
+        "body": "Have students ask AI to pick a random place on Earth: a museum, a city, a landmark, a national park, a glacier, an ancient city. Their job is to find a meaningful or surprising connection between that place and a concept you are teaching right now. They can share it as a quick write, a pin on a shared class map, or a five minute presentation each week. Let the randomness spark the discovery. You will learn a few things along the way too.",
+        "try": "Works from third grade science to high school economics. The students do the finding and the explaining. The AI only spins the globe."
+      }
+    ]
+  },
+  "challenge": {
+    "title": "Which pile of paper would you hand a notebook?",
+    "body": "The training video is about pointing AI at one specific set of documents and asking it questions. Everybody has a stack they wish they could just ask: the employee handbook, the bus routing binder, the nutrition manual, the Tennessee standards for your grade, the IEP paperwork. Tell me which stack is yours. If enough of you name the same one, I will build the notebook and share it.",
+    "url": "https://forms.microsoft.com/r/5iemp14y6m"
+  }
+}
