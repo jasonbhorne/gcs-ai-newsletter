@@ -1,0 +1,184 @@
+{
+  "page_title": "Claude Training for GCS Staff",
+  "kicker": "📚 Claude Training for GCS Staff",
+  "issue_label": "Claude Training · Updated December 2026",
+  "archive_href": "../index.html",
+  "month_year": "December 2026",
+  "issue_no": 26,
+  "slug": "claude",
+  "hero_headline": "Every GCS employee has Claude. Here is how to use it well.",
+  "intro": "This is our standing Claude training page, and this month it is also the newsletter. Every Greeneville City Schools employee, teachers and operations staff alike, can use Claude through a district account. Bookmark this page. It has the videos, the install links, the tool pages, and the rules, and I will add new how-to videos here as I make them. If you only do one thing, watch the four minute video and try one real task this week.",
+  "stats": [
+    {
+      "value": "All",
+      "label": "GCS staff eligible"
+    },
+    {
+      "value": "2",
+      "label": "Tool pages built for you"
+    },
+    {
+      "value": "12 min",
+      "label": "Full staff walkthrough"
+    },
+    {
+      "value": "~5 min",
+      "label": "To skim it all"
+    }
+  ],
+  "video": {
+    "url": "https://www.loom.com/share/bd05ce6ac0c044afb8a717eb1d733147",
+    "label": "Training Video",
+    "title": "Claude for GCS Staff: the full walkthrough",
+    "blurb": "Twelve minutes, built for teachers and operations staff together. It covers how to write a prompt that gets a usable first draft, how our website tools write those prompts for you, the privacy rules from our board policies, a section just for operations, and how to get Claude into Word, Excel, and PowerPoint.",
+    "caption": "Short on time? Start with the four minute getting started video in Start Here, just below."
+  },
+  "sections": [
+    {
+      "name": "Start Here",
+      "sub": "New to Claude? Begin with these",
+      "kind": "read",
+      "items": [
+        {
+          "source": "GCS",
+          "title": "Claude is here for every GCS employee",
+          "takeaway": "Teachers and operations staff can all use Claude through a district account. Look for Claude for Teachers or Claude for Operations in ClassLink, and always sign in with your GCS account, not a personal one. This four minute video shows you where to find it and what it can do.",
+          "url": "https://www.loom.com/share/0f62c93bceb74b07ab53d93b1956197b",
+          "cta": "Watch"
+        },
+        {
+          "source": "GCS",
+          "title": "Getting started in four minutes",
+          "takeaway": "Where to find Claude, the built in teaching tools, the standard chat, connectors and projects, the Office add-in, the browser extension, and the desktop app, all in one short video. Watch this before anything else.",
+          "url": "https://www.loom.com/share/0f62c93bceb74b07ab53d93b1956197b",
+          "cta": "Watch"
+        }
+      ]
+    },
+    {
+      "name": "Get Claude Where You Work",
+      "sub": "Where it gets really useful. This is the part I am most excited about.",
+      "kind": "read",
+      "items": [
+        {
+          "source": "Anthropic",
+          "title": "The Claude desktop app",
+          "takeaway": "Same Claude in its own window on your Mac or Windows computer. It can work with files on your computer, and Cowork can take on longer, multi step jobs for you. Download it and sign in with your GCS account.",
+          "url": "https://claude.com/download",
+          "cta": "Download"
+        },
+        {
+          "source": "GCS",
+          "title": "Claude inside Word, Excel, and PowerPoint",
+          "takeaway": "For everyone, and especially the business office, HR, nutrition, and anyone who lives in spreadsheets. The Claude add-in puts a panel right next to your document, workbook, or slides, so you can ask for drafts, formulas, summaries, and charts without copying anything anywhere. Install it from Microsoft and sign in with your GCS account.",
+          "url": "https://marketplace.microsoft.com/en-us/product/office/WA200010725?tab=Overview",
+          "cta": "Get it"
+        }
+      ]
+    },
+    {
+      "name": "The Tool Pages",
+      "sub": "Pick a tool, fill in a few blanks, open it in Claude",
+      "kind": "read",
+      "items": [
+        {
+          "source": "GCS",
+          "title": "The teacher tool page: pick a tool, fill in a few blanks",
+          "takeaway": "We built a page of ready-made tools for lesson plans, mini-lessons, unit maps, differentiation, behavior support plans, checks for understanding, analyzing class data, and feedback. Each one asks for the details Claude needs, writes a strong prompt for you, and opens it in Claude with one click.",
+          "url": "https://www4.gcschools.net/page/claude-for-teachers-ui",
+          "cta": "Open"
+        },
+        {
+          "source": "GCS",
+          "title": "The operations tool page is built for your jobs",
+          "takeaway": "Ready-made tools for analyzing a spreadsheet, comparing vendor quotes, writing a procedure, onboarding checklists, preventive maintenance and cleaning checklists, food safety training sheets, health awareness messages, route change notices, and more. Fill in the blanks and open it in Claude.",
+          "url": "https://www4.gcschools.net/page/magicops",
+          "cta": "Open"
+        }
+      ]
+    },
+    {
+      "name": "In the Classroom",
+      "sub": "For teachers",
+      "kind": "read",
+      "items": [
+        {
+          "source": "GCS",
+          "title": "Great prompts make the GRADE",
+          "takeaway": "Grade and subject, the Result you want, About your students, Details and limits, and an Example or format. \"Make a lesson on fractions\" gets you something generic. Tell Claude the grade, the standard, the time, what your kids struggle with, and the materials you have, and the first draft is close to ready. The full walkthrough video shows a side by side.",
+          "url": "https://www.loom.com/share/bd05ce6ac0c044afb8a717eb1d733147",
+          "cta": "Watch"
+        },
+        {
+          "source": "GCS",
+          "title": "Your first result is a draft",
+          "takeaway": "Most of the value comes from the second, third, and fourth messages. Claude remembers the conversation, so short follow ups work: \"This is too long for 45 minutes, what would you cut?\" \"Rewrite the directions at a third grade reading level.\" \"Double check every answer and show your work.\"",
+          "url": "https://www.loom.com/share/bd05ce6ac0c044afb8a717eb1d733147",
+          "cta": "Watch"
+        },
+        {
+          "source": "GCS",
+          "title": "Pre-K and early primary: plan your centers faster",
+          "takeaway": "For the Pre-K, kindergarten, and early primary crews. Open the Activity ideas tool, put in the skill you are working on and Pre-K or kindergarten as the grade, and Claude gives you five ways to practice it, with the materials and setup time for each. Good fuel for center rotations. You still pick what fits your room.",
+          "url": "https://www4.gcschools.net/page/claude-for-teachers-ui",
+          "cta": "Try it"
+        }
+      ]
+    },
+    {
+      "name": "Beyond the Classroom",
+      "sub": "For maintenance, custodial, nutrition, transportation, HR, finance, technology, and school health",
+      "kind": "read",
+      "items": [
+        {
+          "source": "GCS",
+          "title": "Email is the shallow end",
+          "takeaway": "Claude can write a good email, but if that is all you use it for, you are missing the boat. Attach a spreadsheet and ask it to find the trends in your work orders, meal counts, or budget lines. Attach state guidance and ask for a checklist your team can follow. Line up three vendor quotes side by side. Plan a summer project with a timeline and a tracker.",
+          "url": "https://www4.gcschools.net/page/magicops",
+          "cta": "Go bigger"
+        }
+      ]
+    },
+    {
+      "name": "Proceed With Caution",
+      "sub": "The rules that come with it",
+      "caution": true,
+      "note": "Claude is a powerful tool, and Board Policy 4.214 and Section L of our Responsible Use Policy set the guardrails. These two habits are not optional.",
+      "kind": "read",
+      "items": [
+        {
+          "source": "GCS",
+          "title": "Leave names and private details out",
+          "takeaway": "Do not enter student or staff names, ID numbers, grades or scores tied to a person, IEP, 504, or health details, salaries, or evaluations. Describe the situation instead, like \"a few students read two grades below level\" or \"a new hire in a part-time role.\" Claude helps just as well without the personal details. Both tool pages spell this out at the top.",
+          "url": "https://www4.gcschools.net/page/claude-for-teachers-ui",
+          "cta": "Read"
+        },
+        {
+          "source": "GCS",
+          "title": "You are always the final reviewer",
+          "takeaway": "AI can be wrong in a very confident voice, especially with math, dates, and citations. Check every fact, number, and answer key yourself before anything reaches students, families, or staff. Our policy says educators vet all AI content, and AI does not make high stakes calls like grading or discipline without a person in charge.",
+          "url": "https://www.loom.com/share/bd05ce6ac0c044afb8a717eb1d733147",
+          "cta": "Watch"
+        }
+      ]
+    },
+    {
+      "name": "Got an Idea?",
+      "sub": "Help shape what we build next",
+      "kind": "read",
+      "items": [
+        {
+          "source": "GCS",
+          "title": "Tell us what tool to build next",
+          "takeaway": "Both tool pages have a suggestion link at the bottom. Got an idea for a new tool, or something that did not work the way you expected? Send it. I read those.",
+          "url": "https://forms.cloud.microsoft/r/DLsBgfQg5m",
+          "cta": "Suggest"
+        }
+      ]
+    }
+  ],
+  "challenge": {
+    "title": "What is the biggest job you would hand Claude?",
+    "body": "Not the email. The real one. The spreadsheet you dread opening, the procedure that only lives in your head, the unit you rebuild every year, the bus schedule puzzle. Tell me the job, and the best ones become the next tools on our pages."
+  }
+}
