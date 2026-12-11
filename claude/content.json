@@ -6,72 +6,79 @@
   "month_year": "December 2026",
   "issue_no": 26,
   "slug": "claude",
-  "hero_headline": "Every GCS employee has Claude. Here is how to use it well.",
-  "intro": "This is our standing Claude training page, and this month it is also the newsletter. Every Greeneville City Schools employee, teachers and operations staff alike, can use Claude through a district account. Bookmark this page. It has the videos, the install links, the tool pages, and the rules, and I will add new how-to videos here as I make them. If you only do one thing, watch the four minute video and try one real task this week.",
+  "hero_headline": "Every GCS employee has Claude. Here is just enough to get going.",
+  "intro": "This is our standing Claude training page. Every Greeneville City Schools employee can use Claude through a district account: teachers, administrators, and operations staff. Start with the short videos below, in order. Each one is a few minutes long and shows one thing. Then pick the tool page for your role and try one real task this week. I will add new videos here as I make them.",
   "stats": [
     {
       "value": "All",
       "label": "GCS staff eligible"
     },
     {
-      "value": "3",
-      "label": "Tool pages built for you"
+      "value": "6",
+      "label": "Short videos, in order"
     },
     {
-      "value": "12 min",
-      "label": "Full staff walkthrough"
+      "value": "3",
+      "label": "Tool pages: teachers, administrators, operations"
     },
     {
       "value": "~5 min",
       "label": "To skim it all"
     }
   ],
-  "video": {
-    "url": "https://www.loom.com/share/bd05ce6ac0c044afb8a717eb1d733147",
-    "label": "Training Video",
-    "title": "Claude for GCS Staff: the full walkthrough",
-    "blurb": "Twelve minutes, built for teachers and operations staff together. It covers how to write a prompt that gets a usable first draft, how our website tools write those prompts for you, the privacy rules from our board policies, a section just for operations, and how to get Claude into Word, Excel, and PowerPoint.",
-    "caption": "Short on time? Start with the four minute getting started video in Start Here, just below."
-  },
   "sections": [
     {
-      "name": "Start Here",
-      "sub": "New to Claude? Begin with these",
+      "name": "Watch in This Order",
+      "sub": "Six short videos, a few minutes each",
       "kind": "read",
       "items": [
         {
-          "source": "GCS",
-          "title": "Step one: get your account",
-          "takeaway": "A video just over a minute long. Go to claude.com/solutions/teachers, click Verify now, enter your gcschools.net email, and sign in with your Microsoft account. Every GC Schools employee qualifies, not just classroom teachers.",
+          "source": "Video 1",
+          "title": "Get your account",
+          "takeaway": "Just over a minute. Go to claude.com/solutions/teachers, click Verify now, enter your gcschools.net email, and sign in with Microsoft. Every Greeneville City Schools employee qualifies, not just classroom teachers.",
           "url": "https://www.loom.com/share/a6b4cbe16e5041fda4662e02d0f11cfe",
           "cta": "Watch"
         },
         {
-          "source": "GCS",
-          "title": "Claude is here for every GCS employee",
-          "takeaway": "Teachers and operations staff can all use Claude through a district account. Look for Claude for Teachers or Claude for Operations in ClassLink, and always sign in with your GCS account, not a personal one. This four minute video shows you where to find it and what it can do.",
-          "url": "https://www.loom.com/share/0f62c93bceb74b07ab53d93b1956197b",
+          "source": "Video 2",
+          "title": "Find your tool page in ClassLink",
+          "takeaway": "About a minute and a half. Open the Claude folder in ClassLink and click the tile for your role: Claude for Teachers, Claude for Administrators, or Claude for Operations. New to AI? The tool pages write the prompt for you.",
+          "url": "https://www.loom.com/share/db7ea0ac18a24d6c9dec0b38a2558a36",
           "cta": "Watch"
         },
         {
-          "source": "GCS",
-          "title": "Teachers: your first lesson plan in three minutes",
+          "source": "Video 3",
+          "title": "Your first lesson plan in three minutes",
           "takeaway": "A tour of the Teachers page inside Claude and our GCS teacher tool page. Pick Full lesson plan, fill in the blanks, click Open in Claude, and see what comes back. It also shows how to start your own chat.",
           "url": "https://www.loom.com/share/be5fc87a82e74af3a59dc4766df08faf",
           "cta": "Watch"
         },
         {
-          "source": "GCS",
-          "title": "Getting started in four minutes",
-          "takeaway": "Where to find Claude, the built in teaching tools, the standard chat, connectors and projects, the Office add-in, the browser extension, and the desktop app, all in one short video. Watch this before anything else.",
-          "url": "https://www.loom.com/share/0f62c93bceb74b07ab53d93b1956197b",
+          "source": "Video 4",
+          "title": "Claude in Word, Excel, and PowerPoint",
+          "takeaway": "About four minutes. In Word, Claude fixes typos and lines up formatting and pictures. In Excel, it builds a dashboard from a gradebook, and you can check every formula. In PowerPoint, it restyles slides in GCS colors. A practice gradebook of fake data is in the Teams folder.",
+          "url": "https://www.loom.com/share/ce3b9b033d164a13bcfc89ca0f2c311e",
+          "cta": "Watch"
+        },
+        {
+          "source": "Video 5",
+          "title": "Claude in Chrome: proofread, summarize, fill out forms",
+          "takeaway": "About three minutes. Claude proofreads a newsletter right on the page, summarizes SCORE's AI guiding principles memo for a fifth grade ELA teacher, and fills out a web form. It shows you its plan and waits for your OK before it acts.",
+          "url": "https://www.loom.com/share/97f4037c2ae04ac0bf0845d4c7791267",
+          "cta": "Watch"
+        },
+        {
+          "source": "Video 6",
+          "title": "Clean up your OneDrive with Claude Code",
+          "takeaway": "About three minutes. Claude looks over your OneDrive and suggests a cleanup: empty folders, duplicates, new folders. Nothing moves until you approve it, and you can undo it.",
+          "url": "https://www.loom.com/share/8a9fe43eb902478da41ff66a47ffc041",
           "cta": "Watch"
         }
       ]
     },
     {
       "name": "Get Claude Where You Work",
-      "sub": "Where it gets really useful. This is the part I am most excited about.",
+      "sub": "Install these once. Videos 4 through 6 show them in action.",
       "kind": "read",
       "items": [
         {
@@ -87,42 +94,14 @@
           "takeaway": "For everyone, and especially the business office, HR, nutrition, and anyone who lives in spreadsheets. The Claude add-in puts a panel right next to your document, workbook, or slides, so you can ask for drafts, formulas, summaries, and charts without copying anything anywhere. Install it from Microsoft and sign in with your GCS account.",
           "url": "https://marketplace.microsoft.com/en-us/product/office/WA200010725?tab=Overview",
           "cta": "Get it"
-        },
-        {
-          "source": "GCS",
-          "title": "Watch it work: Claude in Word, Excel, and PowerPoint",
-          "takeaway": "A four minute demo. In Word, Claude fixes typos and lines up formatting and pictures so pages fit. In Excel, it builds a dashboard from a gradebook, and you can check every formula it writes. In PowerPoint, it restyles slides in GCS colors. The step-by-step guide is in the Claude for Teachers Teams folder, along with a practice gradebook of fake data.",
-          "url": "https://www.loom.com/share/ce3b9b033d164a13bcfc89ca0f2c311e",
-          "cta": "Watch"
-        },
-        {
-          "source": "GCS",
-          "title": "Clean up your OneDrive with Claude Code",
-          "takeaway": "A three minute demo. Claude looks over your OneDrive, then suggests a cleanup: clearing out empty and leftover folders, merging duplicates, and setting up new folders. Nothing moves until you approve it, and the video shows how to undo the changes if you do not like the result.",
-          "url": "https://www.loom.com/share/8a9fe43eb902478da41ff66a47ffc041",
-          "cta": "Watch"
-        },
-        {
-          "source": "GCS",
-          "title": "Claude in Chrome: proofread and summarize in seconds",
-          "takeaway": "A three minute demo of the Claude browser extension. It proofreads a newsletter right on the page and catches things like mismatched dates. Then it summarizes SCORE's new AI guiding principles memo for a fifth grade ELA teacher in about ten seconds, and fills out a web form. Claude shows you its plan and waits for your OK before it acts. The step-by-step guide is in the Claude for Teachers Teams folder.",
-          "url": "https://www.loom.com/share/97f4037c2ae04ac0bf0845d4c7791267",
-          "cta": "Watch"
         }
       ]
     },
     {
       "name": "The Tool Pages",
-      "sub": "Pick a tool, fill in a few blanks, open it in Claude",
+      "sub": "Pick your page, fill in a few blanks, open it in Claude",
       "kind": "read",
       "items": [
-        {
-          "source": "GCS",
-          "title": "Find your tool page in ClassLink",
-          "takeaway": "A video just over a minute and a half long. Open the Claude folder in ClassLink and click the tile for your role: Claude for Teachers, Claude for Operations, or Claude for Administrators. You only see the tiles for your role. New to AI? Start here, because the tool pages do the prompt writing for you.",
-          "url": "https://www.loom.com/share/db7ea0ac18a24d6c9dec0b38a2558a36",
-          "cta": "Watch"
-        },
         {
           "source": "GCS",
           "title": "The teacher tool page: pick a tool, fill in a few blanks",
@@ -154,16 +133,16 @@
         {
           "source": "GCS",
           "title": "Great prompts make the GRADE",
-          "takeaway": "Grade and subject, the Result you want, About your students, Details and limits, and an Example or format. \"Make a lesson on fractions\" gets you something generic. Tell Claude the grade, the standard, the time, what your kids struggle with, and the materials you have, and the first draft is close to ready. The full walkthrough video shows a side by side.",
-          "url": "https://www.loom.com/share/bd05ce6ac0c044afb8a717eb1d733147",
-          "cta": "Watch"
+          "takeaway": "Grade and subject, the Result you want, About your students, Details and limits, and an Example or format. \"Make a lesson on fractions\" gets you something generic. Tell Claude the grade, the standard, the time, what your kids struggle with, and the materials you have, and the first draft is close to ready.",
+          "url": "https://www4.gcschools.net/page/claude-for-teachers-ui",
+          "cta": "Open"
         },
         {
           "source": "GCS",
           "title": "Your first result is a draft",
           "takeaway": "Most of the value comes from the second, third, and fourth messages. Claude remembers the conversation, so short follow ups work: \"This is too long for 45 minutes, what would you cut?\" \"Rewrite the directions at a third grade reading level.\" \"Double check every answer and show your work.\"",
-          "url": "https://www.loom.com/share/bd05ce6ac0c044afb8a717eb1d733147",
-          "cta": "Watch"
+          "url": "https://www4.gcschools.net/page/claude-for-teachers-ui",
+          "cta": "Open"
         },
         {
           "source": "GCS",
@@ -210,6 +189,34 @@
       ]
     },
     {
+      "name": "For School Leaders",
+      "sub": "For principals, assistant principals, and other administrators",
+      "kind": "read",
+      "items": [
+        {
+          "source": "GCS",
+          "title": "Walkthrough feedback without the late night",
+          "takeaway": "Open Walkthrough feedback on the administrator tool page, enter the grade, the focus area, and what you saw. Claude gives you two specific strengths, one next step the teacher could try this week, and a reflective question, in under 150 words. Leave teacher and student names out.",
+          "url": "https://www4.gcschools.net/page/claude-for-administrators",
+          "cta": "Try it"
+        },
+        {
+          "source": "GCS",
+          "title": "The hard message, first draft",
+          "takeaway": "Reply to a concerned parent, Sensitive message to families, and Incident summary, facts only are all on the page. Claude drafts it, you decide what goes out. Describe the situation without student names.",
+          "url": "https://www4.gcschools.net/page/claude-for-administrators",
+          "cta": "Try it"
+        },
+        {
+          "source": "GCS",
+          "title": "Meetings that run themselves",
+          "takeaway": "Staff meeting agenda, PLC agenda and protocol, Data meeting prep, and Drill debrief turn a few notes into a plan you can hand out.",
+          "url": "https://www4.gcschools.net/page/claude-for-administrators",
+          "cta": "Try it"
+        }
+      ]
+    },
+    {
       "name": "Beyond the Classroom",
       "sub": "For maintenance, custodial, nutrition, transportation, HR, finance, technology, and school health",
       "kind": "read",
@@ -233,7 +240,7 @@
         {
           "source": "GCS",
           "title": "Leave names and private details out",
-          "takeaway": "Do not enter student or staff names, ID numbers, grades or scores tied to a person, IEP, 504, or health details, salaries, or evaluations. Describe the situation instead, like \"a few students read two grades below level\" or \"a new hire in a part-time role.\" Claude helps just as well without the personal details. Both tool pages spell this out at the top.",
+          "takeaway": "Do not enter student or staff names, ID numbers, grades or scores tied to a person, IEP, 504, or health details, salaries, or evaluations. Describe the situation instead, like \"a few students read two grades below level\" or \"a new hire in a part-time role.\" Claude helps just as well without the personal details. All three tool pages spell this out at the top.",
           "url": "https://www4.gcschools.net/page/claude-for-teachers-ui",
           "cta": "Read"
         },
@@ -241,8 +248,8 @@
           "source": "GCS",
           "title": "You are always the final reviewer",
           "takeaway": "AI can be wrong in a very confident voice, especially with math, dates, and citations. Check every fact, number, and answer key yourself before anything reaches students, families, or staff. Our policy says educators vet all AI content, and AI does not make high stakes calls like grading or discipline without a person in charge.",
-          "url": "https://www.loom.com/share/bd05ce6ac0c044afb8a717eb1d733147",
-          "cta": "Watch"
+          "url": "https://www4.gcschools.net/page/claude-for-teachers-ui",
+          "cta": "Open"
         }
       ]
     },
@@ -254,7 +261,7 @@
         {
           "source": "GCS",
           "title": "Tell us what tool to build next",
-          "takeaway": "Both tool pages have a suggestion link at the bottom. Got an idea for a new tool, or something that did not work the way you expected? Send it. I read those.",
+          "takeaway": "All three tool pages have a suggestion link at the bottom. Got an idea for a new tool, or something that did not work the way you expected? Send it. I read those.",
           "url": "https://forms.cloud.microsoft/r/DLsBgfQg5m",
           "cta": "Suggest"
         }
