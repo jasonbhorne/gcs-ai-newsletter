@@ -14,7 +14,7 @@
       "label": "GCS staff eligible"
     },
     {
-      "value": "2",
+      "value": "3",
       "label": "Tool pages built for you"
     },
     {
@@ -128,6 +128,13 @@
           "title": "The teacher tool page: pick a tool, fill in a few blanks",
           "takeaway": "We built a page of ready-made tools for lesson plans, mini-lessons, unit maps, differentiation, behavior support plans, checks for understanding, analyzing class data, and feedback. Each one asks for the details Claude needs, writes a strong prompt for you, and opens it in Claude with one click.",
           "url": "https://www4.gcschools.net/page/claude-for-teachers-ui",
+          "cta": "Open"
+        },
+        {
+          "source": "GCS",
+          "title": "The administrator tool page is built for principals and assistant principals",
+          "takeaway": "Ready-made tools for walkthrough feedback, post-observation questions, PLC and data meeting prep, staff meeting agendas, duty and coverage plans, drill debriefs, family newsletters, replies to a concerned parent, attendance plans, survey results, school improvement goals, and budget justifications. Fill in the blanks and open it in Claude.",
+          "url": "https://www4.gcschools.net/page/claude-for-administrators",
           "cta": "Open"
         },
         {
