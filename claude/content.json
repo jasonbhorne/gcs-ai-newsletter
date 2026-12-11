@@ -91,7 +91,7 @@
         {
           "source": "GCS",
           "title": "Watch it work: Claude in Word, Excel, and PowerPoint",
-          "takeaway": "A four minute demo. In Word, Claude fixes typos and lines up formatting and pictures so pages fit. In Excel, it builds a dashboard from a gradebook, and you can check every formula it writes. In PowerPoint, it restyles slides in GCS colors.",
+          "takeaway": "A four minute demo. In Word, Claude fixes typos and lines up formatting and pictures so pages fit. In Excel, it builds a dashboard from a gradebook, and you can check every formula it writes. In PowerPoint, it restyles slides in GCS colors. The step-by-step guide is in the Claude for Teachers Teams folder, along with a practice gradebook of fake data.",
           "url": "https://www.loom.com/share/ce3b9b033d164a13bcfc89ca0f2c311e",
           "cta": "Watch"
         }
