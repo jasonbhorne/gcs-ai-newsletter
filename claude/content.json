@@ -41,9 +41,23 @@
       "items": [
         {
           "source": "GCS",
+          "title": "Step one: get your account",
+          "takeaway": "A video just over a minute long. Go to claude.com/solutions/teachers, click Verify now, enter your gcschools.net email, and sign in with your Microsoft account. Every GC Schools employee qualifies, not just classroom teachers.",
+          "url": "https://www.loom.com/share/a6b4cbe16e5041fda4662e02d0f11cfe",
+          "cta": "Watch"
+        },
+        {
+          "source": "GCS",
           "title": "Claude is here for every GCS employee",
           "takeaway": "Teachers and operations staff can all use Claude through a district account. Look for Claude for Teachers or Claude for Operations in ClassLink, and always sign in with your GCS account, not a personal one. This four minute video shows you where to find it and what it can do.",
           "url": "https://www.loom.com/share/0f62c93bceb74b07ab53d93b1956197b",
+          "cta": "Watch"
+        },
+        {
+          "source": "GCS",
+          "title": "Teachers: your first lesson plan in three minutes",
+          "takeaway": "A tour of the Teachers page inside Claude and our GCS teacher tool page. Pick Full lesson plan, fill in the blanks, click Open in Claude, and see what comes back. It also shows how to start your own chat.",
+          "url": "https://www.loom.com/share/be5fc87a82e74af3a59dc4766df08faf",
           "cta": "Watch"
         },
         {
